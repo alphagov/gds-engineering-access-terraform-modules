@@ -60,7 +60,7 @@ repos:
       - id: gitleaks
 
   - repo: https://github.com/antonbabenko/pre-commit-terraform
-    rev: d0e12caebb2ab0ee8bf98181c8bfe9702bca103d # v1.105.0
+    rev: b9e409b0fee34ee0eee7e6f6a407061f15032926 # v1.109.5
     hooks:
       - id: terraform_fmt
         args:
